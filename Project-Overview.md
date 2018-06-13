@@ -10,7 +10,7 @@ you will enlargen proportional to the damage done
 (enemy target will weaken).
 
 ![*Shifting Allies*](https://github.com/kodeblokken/game/tree/master/images/game.jpg)
-
+![image of game objects](https://github.com/kodeblokken/game/tree/master/images/game.jpg)
 Objects change type randomly withing a range of time.
 Smaller objects move faster than the bigger ones.
 Items spawn throughout the map which can affect

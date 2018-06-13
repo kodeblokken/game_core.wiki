@@ -1,4 +1,3 @@
-# Resources
 ## This is a list of highly useful learning resources for contributors to the project.
 This list was made to make it as easy and pain free as possible to get the information needed to contribute.
 

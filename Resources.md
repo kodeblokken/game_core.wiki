@@ -1,0 +1,14 @@
+# Resources
+## This is a list of highly useful learning resources for contributors to the project.
+This list was made to make it as easy and pain free as possible to get the information needed to contribute.
+
+
+### Game Core
+
+* Extremely good overview of patterns used in gamedev http://gameprogrammingpatterns.com/contents.html
+* Tutorial on using the SDL libary http://lazyfoo.net/SDL_tutorials/
+
+### Game Client
+
+### Game Server
+* material on networking in games https://gafferongames.com/tags/networking

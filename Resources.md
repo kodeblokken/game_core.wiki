@@ -14,3 +14,4 @@ This list was made to make it as easy and pain free as possible to get the infor
 
 ### Misc
 * git project modulation [git submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules)
+* learn CMake http://www.elpauer.org/stuff/learning_cmake.pdf

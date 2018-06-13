@@ -6,6 +6,7 @@ This list was made to make it as easy and pain free as possible to get the infor
 
 * Extremely good overview of patterns used in gamedev http://gameprogrammingpatterns.com/contents.html
 * Tutorial on using the SDL libary http://lazyfoo.net/SDL_tutorials/
+* Youtube channel on creating a game with SDL2 https://www.youtube.com/carlbirch
 
 ### Game Client
 

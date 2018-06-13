@@ -49,4 +49,43 @@ may get a clear indication of what your code is doing
 without needing to study every implementation of every
 function. All code and comments must be written in English.
 
-People use different IDEs and operating systems which can generate files local to these systems. If you want git to handle these files for
+People use different IDEs and operating systems which can generate files local to these systems. If you want git to handle these files for you, just put them or their file extensions into the .gitignore file and git will ignore them. 
+
+```
+/** 
+ *  Returns the sum of x and y.
+ */
+int Foo::add(int x, int y){
+	return x + y;
+}
+```
+
+
+# Stages
+*a non-permanent overview of the different stages* 
+
+###  Stage 1
+Get a working prototype up and running. Basic
+controls in a primitive environment. The essentials 
+of a physics engine. Tests using temporary
+sprites. 
+
+### Stage 2
+Start working on the collision system and the 
+shooting mechanism. A bunch of testing.
+
+### Stage 3
+Implement the different object types and the
+damage/health system. 
+
+### Stage 4 
+Create permament sprites for the object types and
+tiles for a simple map background. Start the work
+on the item system.
+
+### Stage 5 
+Start the work on the network side of things.
+
+### Stage 6
+Implement a menu. Finalize with a bunch of testing.
+

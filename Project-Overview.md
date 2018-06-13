@@ -9,7 +9,7 @@ so will heal/enlarge the target. If you shoot an enemy target
 you will enlargen proportional to the damage done 
 (enemy target will weaken).
 
-![*Shifting Allies*](https://github.com/kodeblokken/game/tree/master/images/game.jpg)
+![*Shifting Allies*](https://raw.githubusercontent.com/kodeblokken/game/master/images/game.jpg)
 ![image of game objects](https://github.com/kodeblokken/game/tree/master/images/game.jpg)
 Objects change type randomly withing a range of time.
 Smaller objects move faster than the bigger ones.

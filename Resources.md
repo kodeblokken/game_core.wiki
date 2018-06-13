@@ -11,3 +11,6 @@ This list was made to make it as easy and pain free as possible to get the infor
 
 ### Game Server
 * material on networking in games https://gafferongames.com/tags/networking
+
+###Misc
+* git submodules [git submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules)
